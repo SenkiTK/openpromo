@@ -8,6 +8,13 @@
       "when": 1753556224094,
       "tag": "0000_giant_blink",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1753984150196,
+      "tag": "0001_plain_stryfe",
+      "breakpoints": true
     }
   ]
 }

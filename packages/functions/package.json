@@ -6,7 +6,9 @@
     "@aws-sdk/client-lambda": "^3.851.0",
     "@aws-sdk/client-scheduler": "^3.848.0",
     "@aws-sdk/client-sfn": "^3.848.0",
+    "@hono/zod-validator": "^0.7.2",
     "@openpromo/core": "workspace:*",
+    "hono": "^4.8.10",
     "sst": "3.17.10",
     "zod": "catalog:"
   },

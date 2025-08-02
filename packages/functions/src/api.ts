@@ -1,9 +1,3 @@
-import { Resource } from "sst";
-import { Handler } from "aws-lambda";
+import { handler } from "../../api/openpromo/src/index";
 
-export const handler: Handler = async (_event) => {
-  return {
-    statusCode: 200,
-    body: `Api is linked to ${Resource.MyBucket.name}.`,
-  };
-};
+export default handler;

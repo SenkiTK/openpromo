@@ -4,16 +4,22 @@
   "packageManager": "pnpm@10.13.1",
   "scripts": {
     "dev": "sst dev",
+    "api:dev": "cd packages/api/openpromo && pnpm dev",
+    "sst:dev": "sst dev",
     "sso": "aws sso login --sso-session=promobase-dev-ray --no-browser"
   },
   "devDependencies": {
-    "@tsconfig/node22": "^22",
-    "typescript": "^5"
+    "@tsconfig/node22": "^22.0.2",
+    "typescript": "^5.8.3",
+    "concurrently": "^8.2.2"
   },
   "dependencies": {
-    "dotenv": "^16.5.0",
-    "hono": "^4.8.5",
+    "@tailwindcss/postcss": "^4.1.11",
+    "dotenv": "^16.6.1",
+    "hono": "^4.8.10",
+    "postcss": "^8.5.6",
     "sst": "3.17.10",
+    "tailwindcss": "^4.1.11",
     "valibot": "^1.1.0"
   }
 }
